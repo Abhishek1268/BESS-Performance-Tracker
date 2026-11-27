@@ -18,10 +18,10 @@ This project simulates a real-world BESS monitoring and reporting workflow:
 1. **Python** generates 730 days of realistic battery cycle data with built-in
    degradation trends and cycle depth dependent efficiency, injected directly
    into a SQLite database
-2. **SQL** analyses the data across 9 queries - covering efficiency, charging
+2. **SQL** analyses the data across 9 queries which is covering efficiency, charging
    costs, degradation tracking, peak shaving savings and cycle depth analysis
 3. **Excel VBA** reads the SQL output automatically and builds a 5-sheet
-   dashboard with formatted tables and charts - no manual work required
+   dashboard with formatted tables and charts, no manual work required
 
 ---
 
