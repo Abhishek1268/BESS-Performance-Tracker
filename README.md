@@ -276,4 +276,5 @@ Society, 167(12). Sandia National Laboratories.
 **Abhishekkumar Panchal**
 M.Eng. Smart Energy Systems - Hochschule Ansbach
 [LinkedIn](https://www.linkedin.com/in/abhishekkumar-prakashkumar-panchal) |
-[GitHub](https://github.com/Abhishek1268)
+[GitHub](https://github.com/Abhishek1268) |
+[E-mail](abhishekpanchal3041@gmail.com)
